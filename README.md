@@ -1,109 +1,24 @@
-# 📈 Bitcoin Market Sentiment Analysis
+<p align="center">
+  <img src="docs/project-banner.svg" width="960" alt="Bitcoin Market Sentiment · An exploratory study of sentiment and trader outcomes">
+</p>
 
-## 📌 Project Overview
+# Bitcoin Market Sentiment
 
-This project analyzes the relationship between **Bitcoin Market
-Sentiment (Fear & Greed Index)** and **historical trader performance**
-to identify hidden patterns and generate actionable trading insights.
+An exploratory study comparing Bitcoin Fear & Greed Index categories with historical trader activity and outcomes. Completed as an internship assessment.
 
-## 🎯 Objective
+## Start here
 
-Analyze how Bitcoin market sentiment influences trader profitability and
-identify actionable insights for improving trading strategies.
+- [Project report](PrimeTrade_Report.pdf) for the methodology and reported findings.
+- [Analysis notebook](PrimeTrade.ipynb) to inspect data cleaning, feature engineering, joins, charts, and statistical testing.
+- [Sentiment data](data/fear_greed_index.csv) and [historical trade data](data/historical_data.csv) for the analysis inputs.
 
-------------------------------------------------------------------------
+## Methods
 
-## 📂 Project Structure
+The notebook uses one-way ANOVA to compare closed PnL and trade size across sentiment categories, Pearson correlation for trade size and closed PnL, and a chi-square test for the relationship between profitability flags and sentiment. The findings describe associations in the supplied data.
 
-``` text
-PrimeTrade.ai/
-│
-├── PrimeTrade.ipynb              # Complete Jupyter Notebook
-├── README.md                     # Project Documentation
-├── requirements.txt              # Required Python Libraries
-├── PrimeTrade_Report.pdf         # Executive Project Report
-│
-└── data/
-    ├── historical_data.csv       # Historical Trading Dataset
-    └── fear_greed_index.csv      # Bitcoin Fear & Greed Index Dataset
+## Run locally
+
+```bash
+python -m pip install -r requirements.txt
+jupyter notebook PrimeTrade.ipynb
 ```
-
-------------------------------------------------------------------------
-
-## 🛠 Technologies Used
-
--   Python
--   Jupyter Notebook
--   NumPy
--   Pandas
--   Matplotlib
--   Seaborn
--   Plotly
--   SciPy
--   Scikit-learn
-
-------------------------------------------------------------------------
-
-## ⚙️ Project Workflow
-
-1.  Data Loading
-2.  Data Cleaning
-3.  Feature Engineering
-4.  Dataset Merging
-5.  Exploratory Data Analysis (EDA)
-6.  Hypothesis Formulation
-7.  Statistical Validation
-8.  Hidden Pattern Discovery
-9.  Business Recommendations
-10. Conclusion
-
-------------------------------------------------------------------------
-
-## 📈 Statistical Tests
-
--   One-Way ANOVA (Closed PnL vs Market Sentiment)
--   One-Way ANOVA (Trade Size vs Market Sentiment)
--   Pearson Correlation (Trade Size vs Closed PnL)
--   Chi-Square Test (Profit Flag vs Market Sentiment)
-
-------------------------------------------------------------------------
-
-## 🔍 Key Findings
-
--   Market sentiment significantly affects trader profitability.
--   Fear generated the highest trading activity.
--   Extreme Greed achieved the highest average profitability.
--   Trade size has only a weak positive relationship with profitability.
--   Winning rates varied across market sentiment categories.
--   Trading activity followed distinct hourly and weekly patterns.
-
-------------------------------------------------------------------------
-
-## 🚀 Installation
-
-``` bash
-pip install -r requirements.txt
-```
-
-## ▶️ Run the Project
-
-``` bash
-jupyter notebook
-```
-
-Open **PrimeTrade.ipynb** and run all cells from top to bottom.
-
-------------------------------------------------------------------------
-
-## 👤 Author
-
-**Mrityunjay Acharya**
-
-Final Year Engineering Student (AI & Machine Learning)
-
-------------------------------------------------------------------------
-
-## 📄 License
-
-Developed as part of an AI/Data Science internship assessment for
-educational and evaluation purposes.
